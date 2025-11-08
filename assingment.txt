@@ -1,0 +1,48 @@
+
+Course: Software Testing & Quality Assurance
+Assignment Title: Student Portal Web Application Testing Report
+Student Name: Mudassir Ahmad
+Student ID / Roll No: 221175
+Instructor: Sir Mansoor Nasir
+
+1. Introduction
+This report presents the Quality Assurance testing process conducted for a Student Portal Web
+Application. The main objective was to verify the functionality and reliability of core features such as
+user login, signup, course registration, and logout. The testing was performed manually using black-box
+techniques to evaluate user interface and functionality.
+
+2. Test Plan
+Scope: Functional testing of login, signup, course registration, and logout features.
+Objectives: Ensure correct operation of major user functionalities.
+Approach: Manual functional testing with positive and negative test cases.
+Environment: Google Chrome, Windows 11, manually created test data.
+Deliverables: Test cases, bug report, test summary report.
+
+3. Test Cases
+TC001 - Login: Enter valid credentials and click Login. Input: Username: student1, Password: 12345.
+Expected: User logs in successfully. Status: Pass
+TC002 - Login (Invalid): Enter wrong password. Input: Username: student1, Password: wrong.
+Expected: Error message displayed. Status: Fail
+TC003 - Signup: Fill valid details and click Signup. Input: Name, Email, Password. Expected: Signup
+successful message. Status: Pass
+TC004 - Course Registration: Select course and click Register. Input: Course CS101. Expected:
+Course added. Status: Pass
+TC005 - Logout: Click Logout button. Expected: Redirect to login page. Status: Fail
+
+4. Bug Report
+BUG001 - Logout does not terminate session. Severity: High, Priority: High. Steps: Login → Logout →
+Go back → Still logged in. Status: Open
+BUG002 - Signup allows invalid email format. Severity: Medium, Priority: Medium. Steps: Enter invalid
+email → Accepted. Status: Open
+
+5. Summary Report
+Total Test Cases: 5
+Passed: 3
+Failed: 2
+Success Rate: 60%
+Key Findings: Session management and email validation issues found.
+
+6. Conclusion
+The Student Portal application meets most functional requirements but requires improvements in
+session management and form validation. Future testing should include security and performance
+evaluations.
